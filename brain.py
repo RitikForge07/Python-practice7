@@ -1,0 +1,199 @@
+# print("hello word")
+
+
+# i = 1
+# while i<=5:
+#     print(i)
+#     i=i+1
+
+
+# for i in range(1,6)
+
+
+
+
+# per = int(input("inter the valuve:"))
+# if per >=90:
+#     print("grade A+")
+# elif per >=80:
+#     print("grade A")
+# elif per >=70:
+#     print("grade B")
+# elif per >=60:
+#     print("grade C")
+# elif per >=50:
+#     print("pass")
+# else:
+#     print("fail")
+
+# def ritik():
+#     print("kaise ho komal") 
+    
+# ritik()
+
+
+
+
+
+
+# def voting():
+#     age = int(input("Enter age: "))
+
+#     if age >= 18:
+#         print("You can vote")
+#     else:
+#         print("You can't vote")
+
+# voting()
+
+
+
+
+
+# i = 2
+# while i<=120:
+#     if i==10:
+#         print("A")
+
+#     if i==18:
+#         print("skip")
+#         i=i+2
+#         continue
+
+#     if i==34:
+#         print("C")
+
+#     if i==50:
+#         print("E")
+
+#     if i==58:
+#         print("skip2")
+#         i=i+2
+#         continue
+
+#     if i==66:
+#         print("F")
+
+#     if i==82:
+#         print("skip3")
+#         i=i+2
+#         continue
+
+#     if i==90:
+#         print("H")
+
+#     if i==106:
+#         print("skip4")
+#         i=i+2
+#         continue
+
+#     print(i)
+
+#     if i==26:
+#         print("B")
+
+#     if i==42:
+#         print("D")
+
+#     if i==74:
+#         print("G")
+
+#     if i==98:
+#         print("I")
+
+#     if i==114:
+#         print("final")
+
+#     if i==120:
+#         print("stop")
+#         break
+
+#     i=i+2
+
+
+
+
+
+
+
+# for i in range(1,60):
+
+#     if i==8:
+#         print("A")
+
+#     if i==13:
+#         print("skip")
+#         continue
+
+#     if i==24:
+#         print("C")
+
+#     if i==31:
+#         print("skip2")
+#         continue
+
+#     if i==45:
+#         print("E")
+
+#     print(i)
+
+#     if i==17:
+#         print("B")
+
+#     if i==38:
+#         print("D")
+
+#     if i==52:
+#         print("Final")
+
+#     if i==58:
+#         print("stop")
+#         break
+
+     
+
+
+
+
+
+
+     
+    
+
+
+
+
+    
+
+    
+
+
+    
+
+
+
+    
+
+    
+
+    
+
+
+
+
+
+
+
+    
+
+
+
+    
+
+
+
+
+
+
+  
+
