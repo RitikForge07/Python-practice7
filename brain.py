@@ -47,6 +47,7 @@
 # voting()
 
 
+# Coding-name-conrol-flow-progrram:("while loop+if continue+break")
 
 
 
@@ -112,7 +113,7 @@
 
 
 
-
+# Coding-name-conrol-flow-progrram:("for loop+if continue+break")
 
 
 
@@ -151,15 +152,105 @@
 #         break
 
      
+# for i in range(1,40):
+
+#     if i==5:
+#         print("Class monitor")
+
+#     if i==11:
+#         print("Absrnt")
+#         continue
+
+#     if i==25:
+#         print("Sport captain")
+
+#     if i==31:
+#         print("leave")
+#         continue
+
+#     if i==18:
+#         print("Excellent")
+
+#     if i==36:
+#         print("topper")
+
+#     if i==39:
+#         print("school closed")
+#         break
+        
+     
+
+
+# for i in range(1,51):
+
+#     if i==5:
+#         print("VIP Custumer")
+
+#     if i==12:
+#         print("Card Blocked")
+#         continue
+
+#     if i==25:
+#         print("priority Custumer")
+
+#     if i==32:
+#         print("Wrong PIN")
+#         continue
+
+#     if i==47:
+#         print("ATM Closing")
+
+#     print(i)
+
+#     if i==18:
+#         ("Case Withdrown")
+
+#     if i==40:
+#         print("Balence Checking")
+
+#     if i==49:
+#         print("ATM Cloied Soon")
+#         break
+    
 
 
 
+# for i in range(1,61):
 
+#     if i==7:
+#         print("Emergency")
 
+#     if i==15:
+#         print("Patient Left")
+#         continue
+
+#     if i==30:
+#         print("VIP Patient")
+
+#     if i==38:
+#         print("Payment Pending")
+#         continue
+
+#     if i==55:
+#        print("Doctor Going Home")
+
+#     print(i)
+
+#     if i==22:
+#         print("X-Ray Done")
+
+#     if i==46:
+#         print("Medicine Given")
+
+#     if i==58:
+#         print("Hospital Closed")
+#         break
+
+    
 
      
     
-
+print("Hello Ritik")
 
 
 
