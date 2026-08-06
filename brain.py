@@ -246,33 +246,86 @@
 #         print("Hospital Closed")
 #         break
 
+
+
+
+
+
+# for i in range(1,91):
+
+#     if i==9:
+#         print("Senior Citizen")
+
+#     if i==18:
+#         print("Ticket Cancelled")
+#         continue
+
+#     if i==36:
+#         print("Tatkal Booking")
+
+#     if i==48:
+#         print("Waiting List")
+#         continue
+
+#     if i==72:
+#         print("Platform Changed")
+
+#     print(i)
+
+#     if i==27:
+#         print("Seat Confirmed")
+
+#     if i==59:
+#         print("Boarding Pass ready")
+
+#     if i==88:
+#         print("Train Departed")
+#         break
+
     
 
-     
-    
-print("Hello Ritik")
-
-
 
     
+# for i in range(1,101):
 
-    
+#     if i==10:
+#         print("Class Monitor")
+
+#     if i==21:
+#         print("Absent")
+#         continue
+
+#     if i==49:
+#         print("Sports Captain")
+
+#     if i==63:
+#         print("On Leave")
+#         continue
+
+#     if i==91:
+#         print("School Closing")
+
+#     print(i)
+
+#     if i==35:
+#         print("Homework Checked")
+
+#     if i==78:
+#         print("Prize Winner")
+
+#     if i==97:
+#         print("Good Bye")
+#         break
 
 
-    
-
-
-
-    
-
-    
-
-    
 
 
 
 
-
+for i in range(1,6):
+    for i in range(1,i+1):
+        print(i,end="")
+    print()
 
 
     
