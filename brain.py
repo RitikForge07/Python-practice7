@@ -322,22 +322,52 @@
 
 
 
-for i in range(1,6):
-    for i in range(1,i+1):
-        print(i,end="")
-    print()
+# for i in range(1,6):
+#     for i in range(1,i+1):
+#         print(i,end="")
+#     print()
+
+
+    
+
+# i = 1
+# while i<=10:
+#     if i % 2==0:
+#         print(i,"Even")
+#     else:
+#         print(i,"Odd")
+#     i=i+1
 
 
     
 
 
 
-    
+# kam1 = int(input("inter the value:"))
+# kam2 = int(input("inter the value:"))
 
+# if kam1 ==kam2:
+#     print("same")
 
-
+# else:
+#     print("different")
 
 
 
   
 
+
+# attempt = 1
+
+# while attempt <=3:
+
+#     password = int(input("inter the password:"))
+
+#     if password == 5555:
+#         print("Logic Successfull")
+#         break
+
+#     else:
+#         print("Wrong Password")
+
+#     attempt = attempt + 1
