@@ -1,9 +1,0 @@
-You: mere liye kya kya kar sakte ho
-Jarvis: Internet ya API error hai
-
-You: aur batao
-Jarvis: Internet ya API error hai
-
-You: instagram open karo
-Jarvis: Internet ya API error hai
-

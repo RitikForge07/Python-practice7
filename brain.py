@@ -371,3 +371,70 @@
 #         print("Wrong Password")
 
 #     attempt = attempt + 1
+
+
+
+
+
+
+
+
+
+
+
+
+# pin = int(input("Enter ATM Pin :"))
+
+# balance = 10000
+
+# if pin == 1234:
+#     print("Login successful")
+#     print("yorr balance :", balance)
+
+#     amount = int(input("Enter whithdrawel amount :"))
+
+#     if amount <= balance:
+#         balance = balance - amount
+#         print("Withdrawel successful")
+#         print*("Remaining Balance", balance)
+#     else:
+#         print("Insufficient Balance")
+
+# else:
+#     print("Invalid Pin")
+                                     
+
+
+
+
+
+
+
+# name = input("inter student name :")
+# print("student name :",name)
+
+
+# hindi = int(input("enter hindi marks :"))
+# math = int(input("enter math marks :"))
+# english = int(input("enter english marks :"))
+# sceince = int(input("enter sceince marks :"))
+
+# total = hindi + math + english + sceince
+# print("total marks :", total) 
+
+# percentage = (total / 400)* 100
+# print("your result :", percentage)
+# if hindi < 33 or math  < 33 or  english < 33 or sceince < 33:
+#     print("fail")
+
+# if percentage >=90:
+#     print("grade A+")
+# elif percentage >=80:
+#     print("grade A")
+# elif percentage >=70:
+#     print("grade B")
+# elif percentage >=60:
+#     print("grade C")
+
+# else:
+#     print("Grade: D")
